@@ -1,0 +1,9 @@
+
+*.zip
+*.pth
+*.pt
+*.tar
+*.gz
+data/
+mvtec_ad_2/
+__pycache__/
